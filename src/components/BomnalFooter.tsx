@@ -73,6 +73,16 @@ export const BomnalFooter: React.FC<BomnalFooterProps> = ({ onOpenAdmin }) => {
                 </a>
               </li>
               <li>
+                <a
+                  href={REALTOR_INFO.magazineUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="hover:text-[#C5A880] flex items-center gap-1 transition-colors"
+                >
+                  <span>부동산 인사이트 매거진 ↗</span>
+                </a>
+              </li>
+              <li>
                 <a href="#curator" className="hover:text-white transition-colors">
                   공인중개사 소개
                 </a>

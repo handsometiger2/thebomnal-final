@@ -208,6 +208,18 @@ export const BomnalHeader: React.FC<BomnalHeaderProps> = ({
               </a>
             );
           })}
+          <a
+            href={REALTOR_INFO.magazineUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="group relative flex flex-col items-center py-2 px-2 transition-colors"
+            title="봄날 부동산 인사이트 매거진"
+          >
+            <span className="font-serif-luxury text-xs xl:text-[13px] tracking-[0.28em] transition-colors flex items-center gap-1 uppercase text-[#141414] font-medium group-hover:text-[#7A0016]">
+              INSIGHT
+              <ExternalLink className="w-3 h-3 text-neutral-400 group-hover:text-[#7A0016]" />
+            </span>
+          </a>
         </nav>
 
         {/* Right Action: Clean Phone & Naver Blog */}
@@ -282,6 +294,16 @@ export const BomnalHeader: React.FC<BomnalHeaderProps> = ({
             >
               <Phone className="w-4 h-4" />
               <span>전화 문의: {REALTOR_INFO.phone}</span>
+            </a>
+
+            <a
+              href={REALTOR_INFO.magazineUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="w-full py-2.5 px-3 rounded-lg bg-neutral-100/90 hover:bg-[#7A0016] text-[#333333] hover:text-white text-xs font-medium flex items-center justify-center gap-2 transition-all group"
+            >
+              <span className="text-xs font-medium">부동산 인사이트 매거진 바로가기</span>
+              <ExternalLink className="w-3.5 h-3.5" />
             </a>
 
             <a

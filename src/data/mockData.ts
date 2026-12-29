@@ -23,6 +23,7 @@ export const REALTOR_INFO = {
   naverLandUrl: FIXED_NAVER_LAND_URL,
   apartmentGalleryUrl: 'https://ais-pre-x4cey3fnurdyqqi2nrwqb5-610206260571.asia-northeast1.run.app',
   naverBlogUrl: 'https://blog.naver.com/bomnalestate',
+  magazineUrl: 'https://blog.thebomnal.com/',
   tistoryUrl: 'https://bomnalestate.tistory.com/',
   instagramUrl: 'https://www.instagram.com/bomnal_estate/',
 };
